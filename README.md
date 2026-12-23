@@ -24,6 +24,12 @@ To add support for more boons, modify [boons.yaml](./boons.yaml), adding:
 - The description of the boon (displayed when the selection is offered)
 - The event which grants the boon's benefits
 
+When adding new mods, add an `install_check` to determine whether the mod is installed. This can be:
+- A `lua` condition to evalue (typically `mods.theModName` if the mod sets a corresponding variable on the `mods` object)
+- A weapon `blueprint` name added by the mod
+
+If you're not sure or a mod can't be detected by either of those, just ask in an issue or PR or on Discord (@1vader).
+
 Then run the `generate.py` Python script to re-generate the XML and Lua files. This requires Python and the `pyyaml` library which can be installed using `pip3 install pyyaml`.
 
 ### Changelog
