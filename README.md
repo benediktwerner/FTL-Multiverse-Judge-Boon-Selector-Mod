@@ -1,6 +1,6 @@
 # FTL Multiverse Judge Boon Selector Mod
 
-[Download for Multiverse 5.4+](https://github.com/benediktwerner/FTL-Multiverse-Judge-Boon-Selector-Mod/releases/download/v1.11.0/Multiverse.Judge.Boon.Selector.ftl)
+[Download for Multiverse 5.4+](https://github.com/benediktwerner/FTL-Multiverse-Judge-Boon-Selector-Mod/releases/download/v1.12.0/Multiverse.Judge.Boon.Selector.ftl)
 
 [Multiverse Forum Thread](https://ftlmultiverse.boards.net/thread/45/judge-boon-selector-mod)
 
@@ -12,7 +12,7 @@ This obviously can screw with the balance a bit since some boons are rather OP b
 
 ## Compatibility with other Multiverse addons
 
-Currently, boons from Forgotten Races, Forgotten Diamonds, Insurrection+ Selection (IPS), Forgemaster, C&C Weapons: Renegade Collection, Fishier Than Light, Darkest Desire, Outer Expansion, Lily's Innovations, Alder's Additions, and RadiKal Sector are supported.
+Currently, boons from Forgotten Races, Forgotten Diamonds, Insurrection+ Selection (IPS), Forgemaster, C&C Weapons: Renegade Collection, Fishier Than Light, Darkest Desire, Outer Expansion, Lily's Innovations, Lily's Beam Emporium, Alder's Additions, and RadiKal Sector are supported.
 
 For this to work properly, make sure Judge Boon Selector is patched after them i.e. is lower in the patch order in Slipstream.
 
@@ -24,8 +24,13 @@ To add support for more boons, modify [boons.yaml](./boons.yaml), adding:
 - The description of the boon (displayed when the selection is offered)
 - The event which grants the boon's benefits
 
+Then run the `generate.py` Python script to re-generate the XML and Lua files. This requires Python and the `pyyaml` library which can be installed using `pip3 install pyyaml`.
+
 ### Changelog
 
+- v1.12
+  - Don't show boons from add-ons that aren't installed anymore (thanks to @Duodecimus and @Arc for helping with this!)
+  - Added support for Lily's Beam Emporium boons (thanks to @Duodecimus)
 - v1.11 Add support for RadiKal boons and new Lily's Innovations boons (thanks to @Icewav3)
 - v1.10 Add support for Alder's Additions boons (thanks to @Duodecimus)
 - v1.9 Add support for Lily's Innovations and new Darkest Desire boons

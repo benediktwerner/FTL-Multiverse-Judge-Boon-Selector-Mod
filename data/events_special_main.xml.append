@@ -252,421 +252,421 @@
         <text>Boon of Chaos (Your resources will constantly fluctuate)</text>
         <event load="BOON_SELECT_CHAOS"/>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_COMMONWEALTH">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_COMMONWEALTH_INSTALLED">
         <text>Boon of The Extinct (Your Commonwealth crew can teleport anywhere)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_ION">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_ION_INSTALLED">
         <text>Blessing of The Ion (You gain 50% ion resistance)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
+    <choice hidden="true" req="JBS_ANY_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN_INSTALLED">
         <text>Boon of The Forgotten (Your salts become immune to suffocation and stuns)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_SALT_GUN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_SALT_GUN_INSTALLED">
         <text>Blessing of Seasoning (Immediately gain a random special weapon)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SALT_GUN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_REVENANT_CREW">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_REVENANT_CREW_INSTALLED">
         <text>Boon of The Revenants (All crew can phase through doors and are immune to suffocation damage)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_REVENANT_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_REVENANT_GUN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_REVENANT_GUN_INSTALLED">
         <text>Blessing of The Undead (Obtain a random multiverse augment)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_REVENANT_GUN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_SNOWMAN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_SNOWMAN_INSTALLED">
         <text>Boon of Snow (All Snowman crew will slow all enemies in the same room as them by 50%)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SNOWMAN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_LAVAMAN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_LAVAMAN_INSTALLED">
         <text>Boon of Lava (All Lavaman crew will constantly deal 2 damage per second to all enemies in the same room as them)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_LAVAMAN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_AIAVATAR">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_AIAVATAR_INSTALLED">
         <text>Boon of Artificiality (All AI Avatars crew will only use 0.1x the space of a normal crew)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_AI_AVATAR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_WITHER_GUN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_WITHER_GUN_INSTALLED">
         <text>Blessing of Withering (All beam weapons pierce 1 additional shield layer)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_WITHER_WEAPON</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_SPHERAX">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_SPHERAX_INSTALLED">
         <text>Boon of The Precursors (Your Spherax crew become immune to stuns)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SPHERAX</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_DIAMOND">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_DIAMOND_INSTALLED">
         <text>Boon of The Diamonds (Your metal diamond crew can phase through doors and gain 20% movement speed)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_DIAMOND</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_OPERATOR">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_OPERATOR_INSTALLED">
         <text>Boon of The Operators (Your operators will now hack the doors of the room they are standing in while in enemy ships)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_OPERATOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_METAL_LANIUS">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_METAL_LANIUS_INSTALLED">
         <text>Boon of Alloys (All Metal Lanius Crew resist mind control and can see adjacent rooms)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_METAL_LANIUS</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_GOLDEN">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_GOLDEN_INSTALLED">
         <text>Blessing of Opulence (You gain 10% more scrap)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_GOLDEN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_COPPER">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_COPPER_INSTALLED">
         <text>Blessing of Rusting (Your combat drones are recovered after fights if not destroyed)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_COPPER</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_FR_BOON_ADAMANTINE">
+    <choice hidden="true" req="JBS_ACH_FR_BOON_ADAMANTINE_INSTALLED">
         <text>Blessing of Cloning (Your crew won't lose skills from being cloned and all start with at least level 1 in all skills)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_ADAMANTINE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_IPS_BOON_HOLO">
+    <choice hidden="true" req="JBS_ACH_IPS_BOON_HOLO_INSTALLED">
         <text>Boon of Virtuality (Gain a hologram crew)</text>
         <event>
             <loadEvent>BOON_SELECT_IPS_HOLO</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_IPS_BOON_SONA">
+    <choice hidden="true" req="JBS_ACH_IPS_BOON_SONA_INSTALLED">
         <text>Boon of Explorers (Your cruiser immediately acquires the Anomaly Detector)</text>
         <event>
             <loadEvent>BOON_SELECT_IPS_SONA</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_IPS_BOON_TECH">
+    <choice hidden="true" req="JBS_ACH_IPS_BOON_TECH_INSTALLED">
         <text>Blessing of Insurrection (Your Stability Index will be set to 275)</text>
         <event>
             <loadEvent>BOON_SELECT_IPS_TECH</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_IPS_BOON_ANNELID">
+    <choice hidden="true" req="JBS_ACH_IPS_BOON_ANNELID_INSTALLED">
         <text>Boon of Annelids (Gain an annelid crew)</text>
         <event>
             <loadEvent>BOON_SELECT_IPS_ANNELID</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_PLATED">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_PLATED_INSTALLED">
         <text>Boon of Plated (All Plated crew gain +1 Ability charge)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_PLATED</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_FORGEARMOR">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_FORGEARMOR_INSTALLED">
         <text>Grant of Armouring (Modular Hull gains +2 notch capacity)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_FORGEARMOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_FORGEWEAPON">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_FORGEWEAPON_INSTALLED">
         <text>Blessing of Forges (The Forgemaster will appear in every sector free of charge)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_FORGEWEAPON</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_FORGEWEAPON_2">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_FORGEWEAPON_2_INSTALLED">
         <text>Greater Blessing of Forges (The Forgemaster's store will contain more and better crafting materials)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_FORGEWEAPON_2</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_ANCWEAPON">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_ANCWEAPON_INSTALLED">
         <text>Blessing of the Foolhardy (Ancalagon crystals gain 50% damage resistance)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_ANCWEAPON</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FM_TERMINUS">
+    <choice hidden="true" req="JBS_ACH_BOON_FM_TERMINUS_INSTALLED">
         <text>Blessing of Twistedness (All crew stats are raised by 5%, most ship stats are increased by 5%)</text>
         <event>
             <loadEvent>BOON_SELECT_FM_TERMINUS</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_NUKE">
+    <choice hidden="true" req="JBS_ACH_BOON_NUKE_INSTALLED">
         <text>Blessing of Nukes (You may choose to receive a free missile at empty beacons)</text>
         <event>
             <loadEvent>BOON_SELECT_NUKE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_FISH">
+    <choice hidden="true" req="JBS_ACH_BOON_FISH_INSTALLED">
         <text>Blessing of Fish (Never fish up junk items)</text>
         <event>
             <loadEvent>BOON_SELECT_FISH</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DEEPONE">
+    <choice hidden="true" req="JBS_ACH_BOON_DEEPONE_INSTALLED">
         <text>Boon of the Deep (Enemies on your ship move 10% slower)</text>
         <event>
             <loadEvent>BOON_SELECT_DEEPONE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDDEEPONE_ELITE">
+    <choice hidden="true" req="JBS_ACH_BOON_DDDEEPONE_ELITE_INSTALLED">
         <text>Boon of the Trenches (Ally Deep Ones reduce nearby enemy ability recharge rate by 50% each)</text>
         <event>
             <loadEvent>BOON_SELECT_DDDEEPONE_ELITE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DEEPONE_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_DEEPONE_EQUIPMENT_INSTALLED">
         <text>Blessing of Dread (20% chance to resist ion damage)</text>
         <event>
             <loadEvent>BOON_SELECT_DEEPONE_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDSOULPLAGUE_CREW">
+    <choice hidden="true" req="JBS_ACH_BOON_DDSOULPLAGUE_CREW_INSTALLED">
         <text>Boon of the Devourer (Soulplague-aligned allies move 30% faster while on your ship)</text>
         <event>
             <loadEvent>BOON_SELECT_DDSOULPLAGUE_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDSOULPLAGUE_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_DDSOULPLAGUE_EQUIPMENT_INSTALLED">
         <text>Blessing of Iridescent Corruption (Ally Husks take 0.25x damage from fire)</text>
         <event>
             <loadEvent>BOON_SELECT_DDSOULPLAGUE_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDSERAPHIM_CREW">
+    <choice hidden="true" req="JBS_ACH_BOON_DDSERAPHIM_CREW_INSTALLED">
         <text>Boon of the Heavens (Ally crew increase nearby enemy fire damage taken by 20% each)</text>
         <event>
             <loadEvent>BOON_SELECT_DDSERAPHIM_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDCORRUPTOR">
+    <choice hidden="true" req="JBS_ACH_BOON_DDCORRUPTOR_INSTALLED">
         <text>Grant of Corrupting (+5 max health for ally Soulplague Tides)</text>
         <event>
             <loadEvent>BOON_SELECT_DDCORRUPTOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DDFALSERADIANCE_GEAR">
+    <choice hidden="true" req="JBS_ACH_BOON_DDFALSERADIANCE_GEAR_INSTALLED">
         <text>Blessing of Fallen Grace (Ally Lightborne break down doors twice as quickly)</text>
         <event>
             <loadEvent>BOON_SELECT_DDFALSERADIANCE_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_DISPARITY_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_DISPARITY_EQUIPMENT_INSTALLED">
         <text>Blessing of Ravenous Darkness (+10 max health for ally Hungering Shadows)</text>
         <event>
             <loadEvent>BOON_SELECT_DISPARITY_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_ACID">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_ACID_INSTALLED">
         <text>Boon of Growth (Acidic crew heal twice as fast and cannot be stunned)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_ACID</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_BIRD">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_BIRD_INSTALLED">
         <text>Boon of Feathers (Gi crew gain an additional 0.25x to their auto repair speed)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_BIRD</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_CULT">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_CULT_INSTALLED">
         <text>Boon of Worship (Vampweed Cultists do 25% more ranged damage)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_CULT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_NECRO">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_NECRO_INSTALLED">
         <text>Boon of Resurrection (Gain 1 Nanite Swarm each jump)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_NECRO</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_SHARD">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_SHARD_INSTALLED">
         <text>Boon of Shattering (Shard-Forged crew do 25% additional sabotage damage)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_SHARD</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_SHLEG">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_SHLEG_INSTALLED">
         <text>Boon of Molluscs (Anarchist Shells gain mind control immunity and Anarchist slugs gain 10% damage resistance)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_SHLEG</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_JUSTICE">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_JUSTICE_INSTALLED">
         <text>Boon of Offerings (The Dark Justicier heals 5hp/s while performing a ritual)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_JUSTICE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_OLD">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_OLD_INSTALLED">
         <text>Boon of Coadunation (Lylmik Crew gain 10% damage bonus per enemy crew)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_OLD</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_SUPER_SHIELDS">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_SUPER_SHIELDS_INSTALLED">
         <text>Grant of Auxiliary Shielding (Add 1 energy shield layer after jump)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_SUPER_SHIELD</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_AEA_CLONE_CRIME">
+    <choice hidden="true" req="JBS_ACH_BOON_AEA_CLONE_CRIME_INSTALLED">
         <text>Grant of Illegally Modified Clonebay (Spawn a weak generic crewmember with a 20 second lifespan onboard your ship after every jump)</text>
         <event>
             <loadEvent>BOON_SELECT_AEA_CLONE_CRIME</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_ABLATIVE_ARMOR">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_ABLATIVE_ARMOR_INSTALLED">
         <text>Grant of Ablation (Repair 1 Hull point for free every jump)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_ABLATIVE_ARMOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_TARGETING_CORE">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_TARGETING_CORE_INSTALLED">
         <text>Grant of Targeting (Grants +10 extra accuracy to all your weapons and drones)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_TARGETING_CORE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_INFUSION_BAY">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_INFUSION_BAY_INSTALLED">
         <text>Grant of Infusion (x0.75 max health and x0.5 all damage taken in your medical facilities)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_INFUSION_BAY</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_SHOCK_NEUTRALIZER">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_SHOCK_NEUTRALIZER_INSTALLED">
         <text>Grant of Neutralization (Ion timers on your ship dissipate 10% faster)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_SHOCK_NEUTRALIZER</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_SYSTEM_BRACERS">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_SYSTEM_BRACERS_INSTALLED">
         <text>Grant of Bracing (System Bracers repair speed penalty is removed)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_SYSTEM_BRACERS</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_ECM_SUITE">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_ECM_SUITE_INSTALLED">
         <text>Grant of ECM (-10% enemy weapon reload speed and -20% enemy shield recharge speed)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_ECM_SUITE</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_FIBER_LINER">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_FIBER_LINER_INSTALLED">
         <text>Grant of Fibers (Your crew takes x0.85 damage from all sources)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_SIREN">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_SIREN_INSTALLED">
         <text>Boon of Utopia (Siren Crew reveal adjacent rooms, become immune to stuns, and don't lose skills when cloned)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_SIREN</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_AVATAR">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_AVATAR_INSTALLED">
         <text>Boon of Anomalies-- (Stability is set to 1--)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_AVATAR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_SPECTRUM">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_SPECTRUM_INSTALLED">
         <text>Blessing of Specturm (Beams pierce 1 additional shield layer)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_SPECTRUM</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_LILY_DISINTEGRATOR">
+    <choice hidden="true" req="JBS_ACH_BOON_LILY_DISINTEGRATOR_INSTALLED">
         <text>Blessing of Disintegration (Enemy crew and drones lose 25% healing and repair speed, and take 2hp/s while on your ship)</text>
         <event>
             <loadEvent>BOON_SELECT_LILY_DISINTEGRATOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_BAM_CREW">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_BAM_CREW_INSTALLED">
         <text>Boon of The RadiKal Bam (RadiKal crew gain 29 health and 1.1x combat damage)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_BAM_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_PUNK_CREW">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_PUNK_CREW_INSTALLED">
         <text>Boon of The RadiKal Punk (RadiKal crew gain 40% faster healing and cloning)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_PUNK_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_SCORCH_CREW">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_SCORCH_CREW_INSTALLED">
         <text>Boon of The RadiKal Scorch (RadiKal crew gain 1.3x movement speed and combat damage in fire)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_SCORCH_CREW</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_BAM_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_BAM_EQUIPMENT_INSTALLED">
         <text>Blessing of RadiKal Toughness (+8% chance to resist hull, system and ion damage from enemy weapons)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_BAM_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_PUNK_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_PUNK_EQUIPMENT_INSTALLED">
         <text>Blessing of RadiKal Cunning (Systems are repaired at x1.3 speed)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_PUNK_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_SCORCH_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_SCORCH_EQUIPMENT_INSTALLED">
         <text>Blessing of RadiKal Fever (+8% weapon charge speed and evasion)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_SCORCH_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH ACH_BOON_RK_BPS_EQUIPMENT">
+    <choice hidden="true" req="JBS_ACH_BOON_RK_BPS_EQUIPMENT_INSTALLED">
         <text>Blessing of RadiKal Projects (+4% chance to resist hull, system and ion damage from enemy weapons, x1.15 system repair speed, +4% weapon charge speed and evasion)</text>
         <event>
             <loadEvent>BOON_SELECT_RK_BPS_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH AA_ACH_BOON_DUSTWORM">
+    <choice hidden="true" req="JBS_AA_ACH_BOON_DUSTWORM_INSTALLED">
         <text>Boon of Worms (Gain a Dustworm Crew)</text>
         <event>
             <loadEvent>AA_BOON_SELECT_DUSTWORM</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH AA_ACH_BOON_DISRUPTOR">
+    <choice hidden="true" req="JBS_AA_ACH_BOON_DISRUPTOR_INSTALLED">
         <text>Blessing of Insulation (Free Ion Field upgrade (50% Ion Resistance))</text>
         <event>
             <loadEvent>AA_BOON_SELECT_DISRUPTOR</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH AA_ACH_BOON_INFUSER">
+    <choice hidden="true" req="JBS_AA_ACH_BOON_INFUSER_INSTALLED">
         <text>Blessing of Empowerment (Your Weapons system naturally has 2 bars of power)</text>
         <event>
             <loadEvent>AA_BOON_SELECT_INFUSER</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH AA_ACH_BOON_IMAGINATOR">
+    <choice hidden="true" req="JBS_AA_ACH_BOON_IMAGINATOR_INSTALLED">
         <text>Blessing of Imagination (At the start of each fight, you can choose to fire an Imaginator beam)</text>
         <event>
             <loadEvent>AA_BOON_SELECT_WONDER</loadEvent>
@@ -735,215 +735,218 @@
         <event name="BOON_SELECT_GATLING" req="ACH ACH_BOON_GATLING"/>
         <event name="BOON_SELECT_MADNESS" req="ACH ACH_BOON_MADNESS"/>
         <event name="BOON_SELECT_CHAOS" req="ACH ACH_BOON_CHAOS"/>
-        <event req="ACH ACH_FR_BOON_COMMONWEALTH">
+        <event req="JBS_ACH_FR_BOON_COMMONWEALTH_INSTALLED">
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_ION">
+        <event req="JBS_ACH_FR_BOON_ION_INSTALLED">
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
-        <event req="JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
+        <event req="JBS_ANY_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_SALT_GUN">
+        <event req="JBS_ACH_FR_BOON_SALT_GUN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_SALT_GUN</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_REVENANT_CREW">
+        <event req="JBS_ACH_FR_BOON_REVENANT_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_FR_REVENANT_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_REVENANT_GUN">
+        <event req="JBS_ACH_FR_BOON_REVENANT_GUN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_REVENANT_GUN</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_SNOWMAN">
+        <event req="JBS_ACH_FR_BOON_SNOWMAN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_SNOWMAN</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_LAVAMAN">
+        <event req="JBS_ACH_FR_BOON_LAVAMAN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_LAVAMAN</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_AIAVATAR">
+        <event req="JBS_ACH_FR_BOON_AIAVATAR_INSTALLED">
             <loadEvent>BOON_SELECT_FR_AI_AVATAR</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_WITHER_GUN">
+        <event req="JBS_ACH_FR_BOON_WITHER_GUN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_WITHER_WEAPON</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_SPHERAX">
+        <event req="JBS_ACH_FR_BOON_SPHERAX_INSTALLED">
             <loadEvent>BOON_SELECT_FR_SPHERAX</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_DIAMOND">
+        <event req="JBS_ACH_FR_BOON_DIAMOND_INSTALLED">
             <loadEvent>BOON_SELECT_FR_DIAMOND</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_OPERATOR">
+        <event req="JBS_ACH_FR_BOON_OPERATOR_INSTALLED">
             <loadEvent>BOON_SELECT_FR_OPERATOR</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_METAL_LANIUS">
+        <event req="JBS_ACH_FR_BOON_METAL_LANIUS_INSTALLED">
             <loadEvent>BOON_SELECT_FR_METAL_LANIUS</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_GOLDEN">
+        <event req="JBS_ACH_FR_BOON_GOLDEN_INSTALLED">
             <loadEvent>BOON_SELECT_FR_GOLDEN</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_COPPER">
+        <event req="JBS_ACH_FR_BOON_COPPER_INSTALLED">
             <loadEvent>BOON_SELECT_FR_COPPER</loadEvent>
         </event>
-        <event req="ACH ACH_FR_BOON_ADAMANTINE">
+        <event req="JBS_ACH_FR_BOON_ADAMANTINE_INSTALLED">
             <loadEvent>BOON_SELECT_FR_ADAMANTINE</loadEvent>
         </event>
-        <event req="ACH ACH_IPS_BOON_HOLO">
+        <event req="JBS_ACH_IPS_BOON_HOLO_INSTALLED">
             <loadEvent>BOON_SELECT_IPS_HOLO</loadEvent>
         </event>
-        <event req="ACH ACH_IPS_BOON_SONA">
+        <event req="JBS_ACH_IPS_BOON_SONA_INSTALLED">
             <loadEvent>BOON_SELECT_IPS_SONA</loadEvent>
         </event>
-        <event req="ACH ACH_IPS_BOON_TECH">
+        <event req="JBS_ACH_IPS_BOON_TECH_INSTALLED">
             <loadEvent>BOON_SELECT_IPS_TECH</loadEvent>
         </event>
-        <event req="ACH ACH_IPS_BOON_ANNELID">
+        <event req="JBS_ACH_IPS_BOON_ANNELID_INSTALLED">
             <loadEvent>BOON_SELECT_IPS_ANNELID</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_PLATED">
+        <event req="JBS_ACH_BOON_FM_PLATED_INSTALLED">
             <loadEvent>BOON_SELECT_FM_PLATED</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_FORGEARMOR">
+        <event req="JBS_ACH_BOON_FM_FORGEARMOR_INSTALLED">
             <loadEvent>BOON_SELECT_FM_FORGEARMOR</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_FORGEWEAPON">
+        <event req="JBS_ACH_BOON_FM_FORGEWEAPON_INSTALLED">
             <loadEvent>BOON_SELECT_FM_FORGEWEAPON</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_FORGEWEAPON_2">
+        <event req="JBS_ACH_BOON_FM_FORGEWEAPON_2_INSTALLED">
             <loadEvent>BOON_SELECT_FM_FORGEWEAPON_2</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_ANCWEAPON">
+        <event req="JBS_ACH_BOON_FM_ANCWEAPON_INSTALLED">
             <loadEvent>BOON_SELECT_FM_ANCWEAPON</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FM_TERMINUS">
+        <event req="JBS_ACH_BOON_FM_TERMINUS_INSTALLED">
             <loadEvent>BOON_SELECT_FM_TERMINUS</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_NUKE">
+        <event req="JBS_ACH_BOON_NUKE_INSTALLED">
             <loadEvent>BOON_SELECT_NUKE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_FISH">
+        <event req="JBS_ACH_BOON_FISH_INSTALLED">
             <loadEvent>BOON_SELECT_FISH</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DEEPONE">
+        <event req="JBS_ACH_BOON_DEEPONE_INSTALLED">
             <loadEvent>BOON_SELECT_DEEPONE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDDEEPONE_ELITE">
+        <event req="JBS_ACH_BOON_DDDEEPONE_ELITE_INSTALLED">
             <loadEvent>BOON_SELECT_DDDEEPONE_ELITE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DEEPONE_EQUIPMENT">
+        <event req="JBS_ACH_BOON_DEEPONE_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_DEEPONE_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDSOULPLAGUE_CREW">
+        <event req="JBS_ACH_BOON_DDSOULPLAGUE_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_DDSOULPLAGUE_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDSOULPLAGUE_EQUIPMENT">
+        <event req="JBS_ACH_BOON_DDSOULPLAGUE_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_DDSOULPLAGUE_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDSERAPHIM_CREW">
+        <event req="JBS_ACH_BOON_DDSERAPHIM_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_DDSERAPHIM_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDCORRUPTOR">
+        <event req="JBS_ACH_BOON_DDCORRUPTOR_INSTALLED">
             <loadEvent>BOON_SELECT_DDCORRUPTOR</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DDFALSERADIANCE_GEAR">
+        <event req="JBS_ACH_BOON_DDFALSERADIANCE_GEAR_INSTALLED">
             <loadEvent>BOON_SELECT_DDFALSERADIANCE_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_DISPARITY_EQUIPMENT">
+        <event req="JBS_ACH_BOON_DISPARITY_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_DISPARITY_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_ACID">
+        <event req="JBS_ACH_BOON_AEA_ACID_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_ACID</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_BIRD">
+        <event req="JBS_ACH_BOON_AEA_BIRD_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_BIRD</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_CULT">
+        <event req="JBS_ACH_BOON_AEA_CULT_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_CULT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_NECRO">
+        <event req="JBS_ACH_BOON_AEA_NECRO_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_NECRO</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_SHARD">
+        <event req="JBS_ACH_BOON_AEA_SHARD_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_SHARD</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_SHLEG">
+        <event req="JBS_ACH_BOON_AEA_SHLEG_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_SHLEG</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_JUSTICE">
+        <event req="JBS_ACH_BOON_AEA_JUSTICE_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_JUSTICE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_OLD">
+        <event req="JBS_ACH_BOON_AEA_OLD_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_OLD</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_SUPER_SHIELDS">
+        <event req="JBS_ACH_BOON_AEA_SUPER_SHIELDS_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_SUPER_SHIELD</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_AEA_CLONE_CRIME">
+        <event req="JBS_ACH_BOON_AEA_CLONE_CRIME_INSTALLED">
             <loadEvent>BOON_SELECT_AEA_CLONE_CRIME</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_ABLATIVE_ARMOR">
+        <event req="JBS_ACH_BOON_LILY_ABLATIVE_ARMOR_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_ABLATIVE_ARMOR</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_TARGETING_CORE">
+        <event req="JBS_ACH_BOON_LILY_TARGETING_CORE_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_TARGETING_CORE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_INFUSION_BAY">
+        <event req="JBS_ACH_BOON_LILY_INFUSION_BAY_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_INFUSION_BAY</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_SHOCK_NEUTRALIZER">
+        <event req="JBS_ACH_BOON_LILY_SHOCK_NEUTRALIZER_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_SHOCK_NEUTRALIZER</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_SYSTEM_BRACERS">
+        <event req="JBS_ACH_BOON_LILY_SYSTEM_BRACERS_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_SYSTEM_BRACERS</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_ECM_SUITE">
+        <event req="JBS_ACH_BOON_LILY_ECM_SUITE_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_ECM_SUITE</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_FIBER_LINER">
+        <event req="JBS_ACH_BOON_LILY_FIBER_LINER_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_SIREN">
+        <event req="JBS_ACH_BOON_LILY_SIREN_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_SIREN</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_AVATAR">
+        <event req="JBS_ACH_BOON_LILY_AVATAR_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_AVATAR</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_SPECTRUM">
+        <event req="JBS_ACH_BOON_LILY_SPECTRUM_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_SPECTRUM</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_LILY_DISINTEGRATOR">
+        <event req="JBS_ACH_BOON_LILY_DISINTEGRATOR_INSTALLED">
             <loadEvent>BOON_SELECT_LILY_DISINTEGRATOR</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_BAM_CREW">
+        <event req="JBS_ACH_BOON_RK_BAM_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_RK_BAM_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_PUNK_CREW">
+        <event req="JBS_ACH_BOON_RK_PUNK_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_RK_PUNK_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_SCORCH_CREW">
+        <event req="JBS_ACH_BOON_RK_SCORCH_CREW_INSTALLED">
             <loadEvent>BOON_SELECT_RK_SCORCH_CREW</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_BAM_EQUIPMENT">
+        <event req="JBS_ACH_BOON_RK_BAM_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_RK_BAM_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_PUNK_EQUIPMENT">
+        <event req="JBS_ACH_BOON_RK_PUNK_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_RK_PUNK_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_SCORCH_EQUIPMENT">
+        <event req="JBS_ACH_BOON_RK_SCORCH_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_RK_SCORCH_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH ACH_BOON_RK_BPS_EQUIPMENT">
+        <event req="JBS_ACH_BOON_RK_BPS_EQUIPMENT_INSTALLED">
             <loadEvent>BOON_SELECT_RK_BPS_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH AA_ACH_BOON_DUSTWORM">
+        <event req="JBS_AA_ACH_BOON_DUSTWORM_INSTALLED">
             <loadEvent>AA_BOON_SELECT_DUSTWORM</loadEvent>
         </event>
-        <event req="ACH AA_ACH_BOON_DISRUPTOR">
+        <event req="JBS_AA_ACH_BOON_DISRUPTOR_INSTALLED">
             <loadEvent>AA_BOON_SELECT_DISRUPTOR</loadEvent>
         </event>
-        <event req="ACH AA_ACH_BOON_INFUSER">
+        <event req="JBS_AA_ACH_BOON_INFUSER_INSTALLED">
             <loadEvent>AA_BOON_SELECT_INFUSER</loadEvent>
         </event>
-        <event req="ACH AA_ACH_BOON_IMAGINATOR">
+        <event req="JBS_AA_ACH_BOON_IMAGINATOR_INSTALLED">
             <loadEvent>AA_BOON_SELECT_WONDER</loadEvent>
         </event>
     </loadEventList>
 </event>
+<mod:findLike type="scripts">
+    <mod-append:script>data/Judge_Boon_Selector_Scripts/JBS_Installed_Mods_Check.lua</mod-append:script>
+</mod:findLike>
