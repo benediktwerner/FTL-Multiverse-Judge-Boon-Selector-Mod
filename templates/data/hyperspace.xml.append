@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod:findLike type="events">
+    <mod:findName type="req" name="ANY_BOON">
+        <mod:setAttributes name="ANY_BOON_LAST_RUN" />
+    </mod:findName>
+</mod:findLike>
+<events>
+    <req name="ANY_BOON">
+        <name>ANY_BOON_LAST_RUN</name>
+        %ANY_BOON_LIST%
+    </req>
+    %CUSTOM_REQS%
+</events>

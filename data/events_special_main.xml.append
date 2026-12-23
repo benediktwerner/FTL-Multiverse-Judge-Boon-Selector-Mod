@@ -100,10 +100,6 @@
         <text>Boon of Ancients (Obelisk and Cognitive crew gain 20 additional health and 15% more damage and repair speed)</text>
         <event load="BOON_SELECT_OBELISK"/>
     </choice>
-    <!-- <choice hidden="true" req="ACH ACH_BOON_SIREN">
-        <text>Boon of </text>
-        <event load="BOON_SELECT_SIREN"/>
-    </choice> -->
     <choice hidden="true" req="ACH ACH_BOON_UNIQUE">
         <text>Boon of Companions (Unique crew lose no skills when cloned, heal 50% faster and gain 15% more damage, repair speed, and movement speed)</text>
         <event load="BOON_SELECT_UNIQUE"/>
@@ -189,7 +185,7 @@
         <event load="BOON_SELECT_STARTER"/>
     </choice>
     <choice hidden="true" req="ACH ACH_BOON_KERNELS">
-        <text>Blessing of Growth (6 missiles) </text>
+        <text>Blessing of Growth (6 missiles)</text>
         <event load="BOON_SELECT_KERNELELITE"/>
     </choice>
     <choice hidden="true" req="ACH ACH_BOON_CRYSELITE">
@@ -256,7 +252,6 @@
         <text>Boon of Chaos (Your resources will constantly fluctuate)</text>
         <event load="BOON_SELECT_CHAOS"/>
     </choice>
-    <!-- Forgotten Races -->
     <choice hidden="true" req="ACH ACH_FR_BOON_COMMONWEALTH">
         <text>Boon of The Extinct (Your Commonwealth crew can teleport anywhere)</text>
         <event>
@@ -269,7 +264,7 @@
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="JUDGE_BOON_SELECTOR_ANY_ACH_FR_SALT_CREW">
+    <choice hidden="true" req="ACH JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
         <text>Boon of The Forgotten (Your salts become immune to suffocation and stuns)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
@@ -323,7 +318,6 @@
             <loadEvent>BOON_SELECT_FR_SPHERAX</loadEvent>
         </event>
     </choice>
-    <!-- Forgotten Diamonds -->
     <choice hidden="true" req="ACH ACH_FR_BOON_DIAMOND">
         <text>Boon of The Diamonds (Your metal diamond crew can phase through doors and gain 20% movement speed)</text>
         <event>
@@ -360,7 +354,6 @@
             <loadEvent>BOON_SELECT_FR_ADAMANTINE</loadEvent>
         </event>
     </choice>
-    <!-- IPS -->
     <choice hidden="true" req="ACH ACH_IPS_BOON_HOLO">
         <text>Boon of Virtuality (Gain a hologram crew)</text>
         <event>
@@ -379,14 +372,12 @@
             <loadEvent>BOON_SELECT_IPS_TECH</loadEvent>
         </event>
     </choice>
-    <!-- Annelids, Isolated. Part of IPS technically -->
     <choice hidden="true" req="ACH ACH_IPS_BOON_ANNELID">
         <text>Boon of Annelids (Gain an annelid crew)</text>
         <event>
             <loadEvent>BOON_SELECT_IPS_ANNELID</loadEvent>
         </event>
     </choice>
-    <!-- Forgemaster -->
     <choice hidden="true" req="ACH ACH_BOON_FM_PLATED">
         <text>Boon of Plated (All Plated crew gain +1 Ability charge)</text>
         <event>
@@ -423,21 +414,18 @@
             <loadEvent>BOON_SELECT_FM_TERMINUS</loadEvent>
         </event>
     </choice>
-    <!-- C&C Weapons: Renegade Collection -->
     <choice hidden="true" req="ACH ACH_BOON_NUKE">
         <text>Blessing of Nukes (You may choose to receive a free missile at empty beacons)</text>
         <event>
             <loadEvent>BOON_SELECT_NUKE</loadEvent>
         </event>
     </choice>
-    <!-- Fishier Than Light -->
     <choice hidden="true" req="ACH ACH_BOON_FISH">
         <text>Blessing of Fish (Never fish up junk items)</text>
         <event>
             <loadEvent>BOON_SELECT_FISH</loadEvent>
         </event>
     </choice>
-    <!-- Darkest Desire -->
     <choice hidden="true" req="ACH ACH_BOON_DEEPONE">
         <text>Boon of the Deep (Enemies on your ship move 10% slower)</text>
         <event>
@@ -492,7 +480,6 @@
             <loadEvent>BOON_SELECT_DISPARITY_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <!-- Outer Expansion -->
     <choice hidden="true" req="ACH ACH_BOON_AEA_ACID">
         <text>Boon of Growth (Acidic crew heal twice as fast and cannot be stunned)</text>
         <event>
@@ -553,7 +540,6 @@
             <loadEvent>BOON_SELECT_AEA_CLONE_CRIME</loadEvent>
         </event>
     </choice>
-    <!-- Lily's Innovations -->
     <choice hidden="true" req="ACH ACH_BOON_LILY_ABLATIVE_ARMOR">
         <text>Grant of Ablation (Repair 1 Hull point for free every jump)</text>
         <event>
@@ -596,7 +582,6 @@
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
         </event>
     </choice>
-    <!-- RadiKal Sector -->
     <choice hidden="true" req="ACH ACH_BOON_RK_BAM_CREW">
         <text>Boon of The RadiKal Bam (RadiKal crew gain 29 health and 1.1x combat damage)</text>
         <event>
@@ -639,7 +624,6 @@
             <loadEvent>BOON_SELECT_RK_BPS_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <!-- Alder's Additions -->
     <choice hidden="true" req="ACH AA_ACH_BOON_DUSTWORM">
         <text>Boon of Worms (Gain a Dustworm Crew)</text>
         <event>
@@ -689,7 +673,6 @@
         <event name="BOON_SELECT_SPIDER" req="ACH ACH_BOON_SPIDER"/>
         <event name="BOON_SELECT_PONY" req="ACH ACH_BOON_PONY"/>
         <event name="BOON_SELECT_OBELISK" req="ACH ACH_BOON_OBELISK"/>
-        <!-- <event name="BOON_SELECT_SIREN" req="ACH ACH_BOON_SIREN"/> -->
         <event name="BOON_SELECT_UNIQUE" req="ACH ACH_BOON_UNIQUE"/>
         <event name="BOON_SELECT_UNIQUEMECH" req="ACH ACH_BOON_A55"/>
         <event name="BOON_SELECT_KIDS" req="ACH ACH_BOON_KIDS"/>
@@ -728,14 +711,13 @@
         <event name="BOON_SELECT_GATLING" req="ACH ACH_BOON_GATLING"/>
         <event name="BOON_SELECT_MADNESS" req="ACH ACH_BOON_MADNESS"/>
         <event name="BOON_SELECT_CHAOS" req="ACH ACH_BOON_CHAOS"/>
-        <!-- Forgotten Races -->
         <event req="ACH ACH_FR_BOON_COMMONWEALTH">
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_CREW</loadEvent>
         </event>
         <event req="ACH ACH_FR_BOON_ION">
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
-        <event req="JUDGE_BOON_SELECTOR_ANY_ACH_FR_SALT_CREW">
+        <event req="ACH JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
         </event>
         <event req="ACH ACH_FR_BOON_SALT_GUN">
@@ -762,7 +744,6 @@
         <event req="ACH ACH_FR_BOON_SPHERAX">
             <loadEvent>BOON_SELECT_FR_SPHERAX</loadEvent>
         </event>
-        <!-- Forgotten Diamonds -->
         <event req="ACH ACH_FR_BOON_DIAMOND">
             <loadEvent>BOON_SELECT_FR_DIAMOND</loadEvent>
         </event>
@@ -781,7 +762,6 @@
         <event req="ACH ACH_FR_BOON_ADAMANTINE">
             <loadEvent>BOON_SELECT_FR_ADAMANTINE</loadEvent>
         </event>
-        <!-- IPS -->
         <event req="ACH ACH_IPS_BOON_HOLO">
             <loadEvent>BOON_SELECT_IPS_HOLO</loadEvent>
         </event>
@@ -791,11 +771,9 @@
         <event req="ACH ACH_IPS_BOON_TECH">
             <loadEvent>BOON_SELECT_IPS_TECH</loadEvent>
         </event>
-        <!-- Annelids, Isolated. Part of IPS technically -->
         <event req="ACH ACH_IPS_BOON_ANNELID">
             <loadEvent>BOON_SELECT_IPS_ANNELID</loadEvent>
         </event>
-        <!-- Forgemaster -->
         <event req="ACH ACH_BOON_FM_PLATED">
             <loadEvent>BOON_SELECT_FM_PLATED</loadEvent>
         </event>
@@ -814,15 +792,12 @@
         <event req="ACH ACH_BOON_FM_TERMINUS">
             <loadEvent>BOON_SELECT_FM_TERMINUS</loadEvent>
         </event>
-        <!-- C&C Weapons: Renegade Collection -->
         <event req="ACH ACH_BOON_NUKE">
             <loadEvent>BOON_SELECT_NUKE</loadEvent>
         </event>
-        <!-- Fishier Than Light -->
         <event req="ACH ACH_BOON_FISH">
             <loadEvent>BOON_SELECT_FISH</loadEvent>
         </event>
-        <!-- Darkest Desire -->
         <event req="ACH ACH_BOON_DEEPONE">
             <loadEvent>BOON_SELECT_DEEPONE</loadEvent>
         </event>
@@ -850,7 +825,6 @@
         <event req="ACH ACH_BOON_DISPARITY_EQUIPMENT">
             <loadEvent>BOON_SELECT_DISPARITY_EQUIPMENT</loadEvent>
         </event>
-        <!-- Outer Expansion -->
         <event req="ACH ACH_BOON_AEA_ACID">
             <loadEvent>BOON_SELECT_AEA_ACID</loadEvent>
         </event>
@@ -881,7 +855,6 @@
         <event req="ACH ACH_BOON_AEA_CLONE_CRIME">
             <loadEvent>BOON_SELECT_AEA_CLONE_CRIME</loadEvent>
         </event>
-        <!-- Lily's Innovations -->
         <event req="ACH ACH_BOON_LILY_ABLATIVE_ARMOR">
             <loadEvent>BOON_SELECT_LILY_ABLATIVE_ARMOR</loadEvent>
         </event>
@@ -903,7 +876,6 @@
         <event req="ACH ACH_BOON_LILY_FIBER_LINER">
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
         </event>
-        <!-- RadiKal Sector -->
         <event req="ACH ACH_BOON_RK_BAM_CREW">
             <loadEvent>BOON_SELECT_RK_BAM_CREW</loadEvent>
         </event>
@@ -925,7 +897,6 @@
         <event req="ACH ACH_BOON_RK_BPS_EQUIPMENT">
             <loadEvent>BOON_SELECT_RK_BPS_EQUIPMENT</loadEvent>
         </event>
-        <!-- Alder's Additions -->
         <event req="ACH AA_ACH_BOON_DUSTWORM">
             <loadEvent>AA_BOON_SELECT_DUSTWORM</loadEvent>
         </event>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mod:findName type="event" name="BOON_SELECT" panic="true">
+    <mod:setAttributes name="BOON_SELECT_LAST_RUN" />
+</mod:findName>
+<event name="BOON_SELECT">
+    <text>Which Boon do you want to receive?</text>
+    <choice hidden="true">
+        <text>Random Boon</text>
+        <event load="BOON_SELECT_RANDOM"/>
+    </choice>
+    <choice hidden="true" req="ANY_BOON_LAST_RUN">
+        <text>Boon gained in the last run</text>
+        <event load="BOON_SELECT_LAST_RUN"/>
+    </choice>
+    %BOON_CHOICES%
+</event>
+<event name="BOON_SELECT_RANDOM">
+    <loadEventList seeded="false">
+        %RANDOM_BOON_EVENTS%
+    </loadEventList>
+</event>
