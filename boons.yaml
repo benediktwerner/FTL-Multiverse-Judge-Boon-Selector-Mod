@@ -358,6 +358,19 @@ mods:
     - achievement: ACH_BOON_LILY_FIBER_LINER
       text: Grant of Fibers (Your crew takes x0.85 damage from all sources)
       event: BOON_SELECT_LILY_FIBER_LINER
+  Lily's Beam Emporium:
+    - achievement: ACH_BOON_LILY_SIREN
+      text: Boon of Utopia (Siren Crew reveal adjacent rooms, become immune to stuns, and don't lose skills when cloned)
+      event: BOON_SELECT_LILY_SIREN
+    - achievement: ACH_BOON_LILY_AVATAR
+      text: Boon of Anomalies-- (Stability is set to 1--)
+      event: BOON_SELECT_LILY_AVATAR
+    - achievement: ACH_BOON_LILY_SPECTRUM
+      text: Blessing of Specturm (Beams pierce 1 additional shield layer)
+      event: BOON_SELECT_LILY_SPECTRUM
+    - achievement: ACH_BOON_LILY_DISINTEGRATOR
+      text: Blessing of Disintegration (Enemy crew and drones lose 25% healing and repair speed, and take 2hp/s while on your ship)
+      event: BOON_SELECT_LILY_DISINTEGRATOR
   RadiKal Sector:
     - achievement: ACH_BOON_RK_BAM_CREW
       text: Boon of The RadiKal Bam (RadiKal crew gain 29 health and 1.1x combat damage)

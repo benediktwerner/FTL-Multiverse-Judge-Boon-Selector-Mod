@@ -582,6 +582,30 @@
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
         </event>
     </choice>
+    <choice hidden="true" req="ACH ACH_BOON_LILY_SIREN">
+        <text>Boon of Utopia (Siren Crew reveal adjacent rooms, become immune to stuns, and don't lose skills when cloned)</text>
+        <event>
+            <loadEvent>BOON_SELECT_LILY_SIREN</loadEvent>
+        </event>
+    </choice>
+    <choice hidden="true" req="ACH ACH_BOON_LILY_AVATAR">
+        <text>Boon of Anomalies-- (Stability is set to 1--)</text>
+        <event>
+            <loadEvent>BOON_SELECT_LILY_AVATAR</loadEvent>
+        </event>
+    </choice>
+    <choice hidden="true" req="ACH ACH_BOON_LILY_SPECTRUM">
+        <text>Blessing of Specturm (Beams pierce 1 additional shield layer)</text>
+        <event>
+            <loadEvent>BOON_SELECT_LILY_SPECTRUM</loadEvent>
+        </event>
+    </choice>
+    <choice hidden="true" req="ACH ACH_BOON_LILY_DISINTEGRATOR">
+        <text>Blessing of Disintegration (Enemy crew and drones lose 25% healing and repair speed, and take 2hp/s while on your ship)</text>
+        <event>
+            <loadEvent>BOON_SELECT_LILY_DISINTEGRATOR</loadEvent>
+        </event>
+    </choice>
     <choice hidden="true" req="ACH ACH_BOON_RK_BAM_CREW">
         <text>Boon of The RadiKal Bam (RadiKal crew gain 29 health and 1.1x combat damage)</text>
         <event>
@@ -875,6 +899,18 @@
         </event>
         <event req="ACH ACH_BOON_LILY_FIBER_LINER">
             <loadEvent>BOON_SELECT_LILY_FIBER_LINER</loadEvent>
+        </event>
+        <event req="ACH ACH_BOON_LILY_SIREN">
+            <loadEvent>BOON_SELECT_LILY_SIREN</loadEvent>
+        </event>
+        <event req="ACH ACH_BOON_LILY_AVATAR">
+            <loadEvent>BOON_SELECT_LILY_AVATAR</loadEvent>
+        </event>
+        <event req="ACH ACH_BOON_LILY_SPECTRUM">
+            <loadEvent>BOON_SELECT_LILY_SPECTRUM</loadEvent>
+        </event>
+        <event req="ACH ACH_BOON_LILY_DISINTEGRATOR">
+            <loadEvent>BOON_SELECT_LILY_DISINTEGRATOR</loadEvent>
         </event>
         <event req="ACH ACH_BOON_RK_BAM_CREW">
             <loadEvent>BOON_SELECT_RK_BAM_CREW</loadEvent>
