@@ -4,6 +4,9 @@
         <mod:setAttributes name="ANY_BOON_LAST_RUN" />
     </mod:findName>
 </mod:findLike>
+<mod:findLike type="scripts">
+    <mod-append:script>data/Judge_Boon_Selector_Scripts/JBS_Installed_Mods_Check.lua</mod-append:script>
+</mod:findLike>
 <events>
     <req name="ANY_BOON">
         <name>ANY_BOON_LAST_RUN</name>
@@ -139,565 +142,287 @@
         <name>JBS_AA_ACH_BOON_IMAGINATOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_COMMONWEALTH_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_COMMONWEALTH</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_COMMONWEALTH</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_ION_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_ION</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_ION</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
         <name>ACH ACH_FR_BOON_SALT</name>
         <name>ACH ACH_FR_BOON_OBYN</name>
     </req>
     <req name="JBS_ANY_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN_INSTALLED" type="all">
-        <req type="any" load="JBS_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>JBS_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_SALT_GUN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_SALT_GUN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_SALT_GUN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_REVENANT_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_REVENANT_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_REVENANT_CREW</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_REVENANT_GUN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_REVENANT_GUN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_REVENANT_GUN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_SNOWMAN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_SNOWMAN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_SNOWMAN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_LAVAMAN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_LAVAMAN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_LAVAMAN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_AIAVATAR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_AIAVATAR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_AIAVATAR</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_WITHER_GUN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_WITHER_GUN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_WITHER_GUN</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_SPHERAX_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_SPHERAX</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_SPHERAX</name>
+        <name>JBS_FORGOTTEN_RACES_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_DIAMOND_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_DIAMOND</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_DIAMOND</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_OPERATOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_OPERATOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_OPERATOR</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_METAL_LANIUS_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_METAL_LANIUS</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_METAL_LANIUS</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_GOLDEN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_GOLDEN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_GOLDEN</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_COPPER_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_COPPER</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_COPPER</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_FR_BOON_ADAMANTINE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_FR_BOON_ADAMANTINE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_FR_BOON_ADAMANTINE</name>
+        <name>JBS_FORGOTTEN_DIAMONDS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_IPS_BOON_HOLO_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_IPS_BOON_HOLO</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_IPS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_IPS_BOON_HOLO</name>
+        <name>JBS_IPS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_IPS_BOON_SONA_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_IPS_BOON_SONA</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_IPS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_IPS_BOON_SONA</name>
+        <name>JBS_IPS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_IPS_BOON_TECH_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_IPS_BOON_TECH</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_IPS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_IPS_BOON_TECH</name>
+        <name>JBS_IPS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_IPS_BOON_ANNELID_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_IPS_BOON_ANNELID</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_IPS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_IPS_BOON_ANNELID</name>
+        <name>JBS_IPS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_PLATED_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_PLATED</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_PLATED</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_FORGEARMOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_FORGEARMOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_FORGEARMOR</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_FORGEWEAPON_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_FORGEWEAPON</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_FORGEWEAPON</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_FORGEWEAPON_2_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_FORGEWEAPON_2</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_FORGEWEAPON_2</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_ANCWEAPON_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_ANCWEAPON</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_ANCWEAPON</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FM_TERMINUS_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FM_TERMINUS</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FORGEMASTER_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FM_TERMINUS</name>
+        <name>JBS_FORGEMASTER_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_NUKE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_NUKE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_C_C_WEAPONS_RENEGADE_COLLECTION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_NUKE</name>
+        <name>JBS_C_C_WEAPONS_RENEGADE_COLLECTION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_FISH_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_FISH</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_FISHIER_THAN_LIGHT_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_FISH</name>
+        <name>JBS_FISHIER_THAN_LIGHT_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DEEPONE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DEEPONE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DEEPONE</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDDEEPONE_ELITE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDDEEPONE_ELITE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDDEEPONE_ELITE</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DEEPONE_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DEEPONE_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DEEPONE_EQUIPMENT</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDSOULPLAGUE_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDSOULPLAGUE_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDSOULPLAGUE_CREW</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDSOULPLAGUE_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDSOULPLAGUE_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDSOULPLAGUE_EQUIPMENT</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDSERAPHIM_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDSERAPHIM_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDSERAPHIM_CREW</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDCORRUPTOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDCORRUPTOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDCORRUPTOR</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DDFALSERADIANCE_GEAR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DDFALSERADIANCE_GEAR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DDFALSERADIANCE_GEAR</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_DISPARITY_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_DISPARITY_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_DARKEST_DESIRE_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_DISPARITY_EQUIPMENT</name>
+        <name>JBS_DARKEST_DESIRE_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_ACID_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_ACID</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_ACID</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_BIRD_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_BIRD</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_BIRD</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_CULT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_CULT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_CULT</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_NECRO_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_NECRO</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_NECRO</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_SHARD_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_SHARD</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_SHARD</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_SHLEG_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_SHLEG</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_SHLEG</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_JUSTICE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_JUSTICE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_JUSTICE</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_OLD_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_OLD</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_OLD</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_SUPER_SHIELDS_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_SUPER_SHIELDS</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_SUPER_SHIELDS</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_AEA_CLONE_CRIME_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_AEA_CLONE_CRIME</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_OUTER_EXPANSION_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_AEA_CLONE_CRIME</name>
+        <name>JBS_OUTER_EXPANSION_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_ABLATIVE_ARMOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_ABLATIVE_ARMOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_ABLATIVE_ARMOR</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_TARGETING_CORE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_TARGETING_CORE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_TARGETING_CORE</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_INFUSION_BAY_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_INFUSION_BAY</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_INFUSION_BAY</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_SHOCK_NEUTRALIZER_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_SHOCK_NEUTRALIZER</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_SHOCK_NEUTRALIZER</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_SYSTEM_BRACERS_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_SYSTEM_BRACERS</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_SYSTEM_BRACERS</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_ECM_SUITE_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_ECM_SUITE</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_ECM_SUITE</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_FIBER_LINER_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_FIBER_LINER</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_FIBER_LINER</name>
+        <name>JBS_LILY_S_INNOVATIONS_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_SIREN_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_SIREN</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_SIREN</name>
+        <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_AVATAR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_AVATAR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_AVATAR</name>
+        <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_SPECTRUM_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_SPECTRUM</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_SPECTRUM</name>
+        <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_LILY_DISINTEGRATOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_LILY_DISINTEGRATOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_LILY_DISINTEGRATOR</name>
+        <name>JBS_LILY_S_BEAM_EMPORIUM_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_BAM_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_BAM_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_BAM_CREW</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_PUNK_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_PUNK_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_PUNK_CREW</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_SCORCH_CREW_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_SCORCH_CREW</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_SCORCH_CREW</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_BAM_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_BAM_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_BAM_EQUIPMENT</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_PUNK_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_PUNK_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_PUNK_EQUIPMENT</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_SCORCH_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_SCORCH_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_SCORCH_EQUIPMENT</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_ACH_BOON_RK_BPS_EQUIPMENT_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH ACH_BOON_RK_BPS_EQUIPMENT</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
-        </req>
+        <name>ACH ACH_BOON_RK_BPS_EQUIPMENT</name>
+        <name>JBS_RADIKAL_SECTOR_INSTALLED</name>
     </req>
     <req name="JBS_AA_ACH_BOON_DUSTWORM_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH AA_ACH_BOON_DUSTWORM</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
-        </req>
+        <name>ACH AA_ACH_BOON_DUSTWORM</name>
+        <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
     </req>
     <req name="JBS_AA_ACH_BOON_DISRUPTOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH AA_ACH_BOON_DISRUPTOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
-        </req>
+        <name>ACH AA_ACH_BOON_DISRUPTOR</name>
+        <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
     </req>
     <req name="JBS_AA_ACH_BOON_INFUSER_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH AA_ACH_BOON_INFUSER</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
-        </req>
+        <name>ACH AA_ACH_BOON_INFUSER</name>
+        <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
     </req>
     <req name="JBS_AA_ACH_BOON_IMAGINATOR_INSTALLED" type="all">
-        <req lvl="1">
-            <name>ACH AA_ACH_BOON_IMAGINATOR</name>
-        </req>
-        <req lvl="1">
-            <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
-        </req>
+        <name>ACH AA_ACH_BOON_IMAGINATOR</name>
+        <name>JBS_ALDER_S_ADDITIONS_INSTALLED</name>
     </req>
 </events>

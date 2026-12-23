@@ -1,4 +1,4 @@
-mods.Judge_Boon_Selector = {}
+mods.JudgeBoonSelector = {}
 
 script.on_init(function()
     if mods.fr then

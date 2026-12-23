@@ -76,15 +76,8 @@ for name, mod in boons["mods"].items():
             req_installed = f"JBS_{boon["achievement"]}_INSTALLED"
 
         custom_reqs.append(f"""<req name="{req_installed}" type="all">""")
-        if req.startswith("ACH "):
-            custom_reqs.append(f"""    <req lvl="1">""")
-            custom_reqs.append(f"""        <name>{req}</name>""")
-            custom_reqs.append(f"""    </req>""")
-        else:
-            custom_reqs.append(f"""    <req type="any" load="{req}">""")
-        custom_reqs.append(f"""    <req lvl="1">""")
-        custom_reqs.append(f"""        <name>{req_mod_installed}</name>""")
-        custom_reqs.append(f"""    </req>""")
+        custom_reqs.append(f"""    <name>{req}</name>""")
+        custom_reqs.append(f"""    <name>{req_mod_installed}</name>""")
         custom_reqs.append(f"""</req>""")
 
         any_boon_list.append(f"<name>{req_installed}</name>")

@@ -19,6 +19,3 @@
         %RANDOM_BOON_EVENTS%
     </loadEventList>
 </event>
-<mod:findLike type="scripts">
-    <mod-append:script>data/Judge_Boon_Selector_Scripts/JBS_Installed_Mods_Check.lua</mod-append:script>
-</mod:findLike>

@@ -1,4 +1,4 @@
-mods.Judge_Boon_Selector = {}
+mods.JudgeBoonSelector = {}
 
 script.on_init(function()
     %CHECK_INSTALLED_MODS%
