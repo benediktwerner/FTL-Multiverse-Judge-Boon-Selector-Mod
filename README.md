@@ -16,6 +16,14 @@ Currently, boons from Forgotten Races, Forgotten Diamonds, Insurrection+ Selecti
 
 For this to work properly, make sure Judge Boon Selector is patched after them i.e. is lower in the patch order in Slipstream.
 
+## Contributing
+
+To add support for more boons, modify [boons.yaml](./boons.yaml), adding:
+
+- The achievement unlocking the boon
+- The description of the boon (displayed when the selection is offered)
+- The event which grants the boon's benefits
+
 ### Changelog
 
 - v1.11 Add support for RadiKal boons and new Lily's Innovations boons (thanks to @Icewav3)
