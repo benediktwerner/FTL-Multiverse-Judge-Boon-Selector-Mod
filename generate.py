@@ -41,22 +41,22 @@ for name, mod_boons in boons["mods"].items():
     name = re.sub(r"\W+", "_", name).upper()
     for boon in mod_boons:
         if "achievements" in boon:
-            ach_name = f"JUDGE_BOON_SELECTOR_ANY_ACH_{'_'.join(boon["achievements"])}"
+            req = f"JUDGE_BOON_SELECTOR_ANY_ACH_{'_'.join(boon["achievements"])}"
 
-            custom_reqs.append(f"""<req name="{ach_name}">""")
+            custom_reqs.append(f"""<req name="{req}">""")
             for ach in boon["achievements"]:
                 custom_reqs.append(f"    <name>ACH {ach}</name>")
             custom_reqs.append("</req>")
         else:
-            ach_name = boon["achievement"]
+            req = "ACH " + boon["achievement"]
 
-        any_boon_list.append(f"<name>ACH {ach_name}</name>")
+        any_boon_list.append(f"<name>{req}</name>")
 
-        random_boon_events.append(f"""<event req="ACH {ach_name}">""")
+        random_boon_events.append(f"""<event req="{req}">""")
         random_boon_events.append(f"""    <loadEvent>{boon["event"]}</loadEvent>""")
         random_boon_events.append(f"""</event>""")
 
-        boon_choices.append(f"""<choice hidden="true" req="ACH {ach_name}">""")
+        boon_choices.append(f"""<choice hidden="true" req="{req}">""")
         boon_choices.append(f"""    <text>{boon["text"]}</text>""")
         boon_choices.append(f"""    <event>""")
         boon_choices.append(f"""        <loadEvent>{boon["event"]}</loadEvent>""")

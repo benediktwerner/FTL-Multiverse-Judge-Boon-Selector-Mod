@@ -264,7 +264,7 @@
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
     </choice>
-    <choice hidden="true" req="ACH JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
+    <choice hidden="true" req="JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
         <text>Boon of The Forgotten (Your salts become immune to suffocation and stuns)</text>
         <event>
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
@@ -741,7 +741,7 @@
         <event req="ACH ACH_FR_BOON_ION">
             <loadEvent>BOON_SELECT_FR_COMMONWEALTH_EQUIPMENT</loadEvent>
         </event>
-        <event req="ACH JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
+        <event req="JUDGE_BOON_SELECTOR_ANY_ACH_ACH_FR_BOON_SALT_ACH_FR_BOON_OBYN">
             <loadEvent>BOON_SELECT_FR_SALT_CREW</loadEvent>
         </event>
         <event req="ACH ACH_FR_BOON_SALT_GUN">
