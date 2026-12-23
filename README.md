@@ -1,6 +1,6 @@
 # FTL Multiverse Judge Boon Selector Mod
 
-[Download for Multiverse 5.4+](https://github.com/benediktwerner/FTL-Multiverse-Judge-Boon-Selector-Mod/releases/download/v1.10.0/Multiverse.Judge.Boon.Selector.ftl)
+[Download for Multiverse 5.4+](https://github.com/benediktwerner/FTL-Multiverse-Judge-Boon-Selector-Mod/releases/download/v1.11.0/Multiverse.Judge.Boon.Selector.ftl)
 
 [Multiverse Forum Thread](https://ftlmultiverse.boards.net/thread/45/judge-boon-selector-mod)
 
@@ -18,6 +18,7 @@ For this to work properly, make sure Judge Boon Selector is patched after them i
 
 ### Changelog
 
+- v1.11 Add support for RadiKal boons and new Lily's Innovations boons (thanks to @Icewav3)
 - v1.10 Add support for Alder's Additions boons (thanks to @Duodecimus)
 - v1.9 Add support for Lily's Innovations and new Darkest Desire boons
 - v1.8 Add support for Outer Expansion boons
